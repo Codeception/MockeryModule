@@ -16,7 +16,7 @@
     "minimum-stability": "dev",
     "require": {
         "mockery/mockery": "^0.8|^0.9|^1.0",
-        "codeception/codeception": "^5.0.0-alpha1"
+        "codeception/codeception": "^5.0.0-alpha1 || ^6.0"
     },
     "conflict": {
         "codeception/codeception": "<5.0"
